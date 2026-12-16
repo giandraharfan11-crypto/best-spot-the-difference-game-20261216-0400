@@ -1,5 +1,7 @@
 # Skygarden Archipelago — Spot the Difference
 
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
+
 Six floating garden isles drift above a sea of clouds, and every isle has a
 twin. The twins look identical at a glance — but a lantern has changed colour,
 a kite has flipped, a villager's shirt is different, something has quietly
